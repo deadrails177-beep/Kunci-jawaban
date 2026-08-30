@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      overflow: hidden;
+    }
+
+    #Button {
+      position: absolute;
+      z-index: 10;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 15px 30px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    #video {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: 5;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Jawaban pancasila</h1>
+
+  <button id="Button">Lihat</button>
+
+  <video id="video" loop controls>
+    <source src="Vidio kunci jawaban.mp4" type="video/mp4">
+  </video>
+
+  <script>
+    const Button = document.getElementById("Button");
+    const video = document.getElementById("video");
+
+    Button.addEventListener("click", function () {
+      video.style.display = "block";
+      video.muted = false;
+      video.volume = 1.0;
+      video.play();
+    });
+  </script>
+
+</body>
+</html>
